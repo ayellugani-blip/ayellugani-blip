@@ -17,10 +17,10 @@
 
 I am **Anudeep Yellugani** — an **AI/ML Engineer**, **Graphic Designer**, and **Game Artist** pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **ITM University**, based in **Gwalior, India**.
 
-My work lives where engineering meets visual storytelling: building gamified security and quantum-computing platforms, designing verifiable blockchain pipelines, training applied ML models, and crafting dark cinematic interfaces and 3D worlds. Off-clock, I direct visual edits and study cinematography through [`@cinema_bastards`](https://www.instagram.com/cinema_bastards/).
+My work lives where engineering meets visual storytelling: building gamified security and quantum-computing platforms, designing verifiable blockchain pipelines, training applied ML models, and crafting dark cinematic interfaces and 3D worlds. Off-clock, I built and run [`@cinema_bastards`](https://www.instagram.com/cinema_bastards/) — a cinema community on Instagram that reached **10K+ followers**.
 
 - **Focus** &nbsp;`—`&nbsp; Applied AI / ML, Interactive Cybersecurity Platforms, 3D & Editorial Design
-- **Milestone** &nbsp;`—`&nbsp; First ITM University club project (`Cyber Avengers`) to receive patent approval
+- **Milestones** &nbsp;`—`&nbsp; First ITM University club project (`Cyber Avengers`) to earn a patent &nbsp;•&nbsp; **10K+ followers** on [`@cinema_bastards`](https://www.instagram.com/cinema_bastards/)
 - **Base** &nbsp;`—`&nbsp; Hyderabad, India &nbsp;•&nbsp; Open to collaborations & creative engineering roles
 
 ---
