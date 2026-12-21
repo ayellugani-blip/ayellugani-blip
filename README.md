@@ -15,7 +15,7 @@
 
 ### `01 //` THE DIRECTOR'S NOTE
 
-I am **Anudeep Yellugani** — an **AI/ML Engineer**, **Graphic Designer**, and **Game Artist** pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **ITM University**, based in **Hyderabad, India**.
+I am **Anudeep Yellugani** — an **AI/ML Engineer**, **Graphic Designer**, and **Game Artist** pursuing a **B.Tech in Artificial Intelligence & Machine Learning** at **ITM University**, based in **Gwalior, India**.
 
 My work lives where engineering meets visual storytelling: building gamified security and quantum-computing platforms, designing verifiable blockchain pipelines, training applied ML models, and crafting dark cinematic interfaces and 3D worlds. Off-clock, I direct visual edits and study cinematography through [`@cinema_bastards`](https://www.instagram.com/cinema_bastards/).
 
