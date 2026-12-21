@@ -1,0 +1,12 @@
+# Local build brief & design session sync (keep out of public GitHub profile repo)
+PROFILE_BRIEF.md
+
+# Local SVG/README preview file (keep out of public repo)
+preview.html
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

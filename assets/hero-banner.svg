@@ -1,0 +1,344 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 455" width="1000" height="455" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Anudeep Yellugani — AI/ML Engineer, Graphic Designer &amp; Game Artist</title>
+  <desc id="hero-desc">2.20:1 cinema viewfinder hero banner in Dunesday brown and dark green featuring subtle REC indicator, film grain, scanlines, and anamorphic lens flare.</desc>
+
+  <defs>
+    <!-- Dunesday: Deep Latverian Dark Green -> Espresso-Earth Backdrop -->
+    <radialGradient id="bg-vignette" cx="50%" cy="50%" r="72%" fx="50%" fy="48%">
+      <stop offset="0%" stop-color="#16241B"/>
+      <stop offset="48%" stop-color="#0C1812"/>
+      <stop offset="100%" stop-color="#0B0805"/>
+    </radialGradient>
+
+    <!-- Earthy peat-obsidian edge vignette -->
+    <radialGradient id="edge-shadow" cx="50%" cy="50%" r="65%">
+      <stop offset="56%" stop-color="#050604" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#050604" stop-opacity="0.80"/>
+    </radialGradient>
+
+    <!-- Split-Tone Anamorphic Horizontal Lens Flare (Umber Brown <-> Dark Emerald) -->
+    <linearGradient id="anamorphic-streak" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5C3B24" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#8C5A3C" stop-opacity="0.10"/>
+      <stop offset="42%" stop-color="#4F946C" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#B07D5B" stop-opacity="0.34"/>
+      <stop offset="58%" stop-color="#4F946C" stop-opacity="0.24"/>
+      <stop offset="80%" stop-color="#8C5A3C" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#5C3B24" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Secondary ultra-thin flare core -->
+    <linearGradient id="flare-core" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8C5A3C" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#65AB82" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#F2ECE4" stop-opacity="0.52"/>
+      <stop offset="65%" stop-color="#65AB82" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#8C5A3C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient warm Arrakis umber-brown bloom behind title -->
+    <radialGradient id="title-glow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#8C5A3C" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#5C3B24" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#090A07" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Hero Display Name Subtle Parchment Bone->Warm Sandstone Gradient -->
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F2ECE4"/>
+      <stop offset="68%" stop-color="#DFD6CA"/>
+      <stop offset="100%" stop-color="#A9A292"/>
+    </linearGradient>
+
+    <!-- Hairline Rule Fade (Moss -> Warm Saddle Brown -> Moss) -->
+    <linearGradient id="divider-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2A3326" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#3E4738" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#B07D5B" stop-opacity="0.95"/>
+      <stop offset="78%" stop-color="#3E4738" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2A3326" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Sweeping Vertical Scanline Band (subtle dark emerald) -->
+    <linearGradient id="scan-sweep" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4F946C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4F946C" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#4F946C" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Fine Horizontal CRT / Cinema Scanlines -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#050604" fill-opacity="0.28"/>
+    </pattern>
+
+    <!-- Desaturated Warm Olive-Earth Film Grain -->
+    <filter id="film-grain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" in="noise" values="
+        0.28 0 0 0 0
+        0.29 0 0 0 0
+        0.21 0 0 0 0
+        0    0 0 0.068 0"/>
+    </filter>
+
+    <!-- Soft REC dot glow (sole permitted red element) -->
+    <radialGradient id="rec-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#EF4444" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Traveling glint gradient inside letterbox hairline (warm dune umber) -->
+    <linearGradient id="glint-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B07D5B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#B07D5B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B07D5B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Clip strictly inside the active widescreen aperture -->
+    <clipPath id="aperture-clip">
+      <rect x="0" y="40" width="1000" height="375"/>
+    </clipPath>
+
+    <!-- Subtle moving glare mask -->
+    <clipPath id="outer-clip">
+      <rect x="0" y="0" width="1000" height="455" rx="10" ry="10"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'Courier New', monospace;
+      }
+      .sans {
+        font-family: 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+      }
+      .rec-dot {
+        animation: recPulse 1.8s ease-in-out infinite;
+      }
+      .flare-breath {
+        animation: flareBreath 7s ease-in-out infinite;
+      }
+      .lens-spin-slow {
+        transform-origin: 500px 227.5px;
+        animation: slowRotate 48s linear infinite;
+      }
+      .cursor-blink {
+        animation: blinkStep 1.2s steps(1, end) infinite;
+      }
+      @keyframes recPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.25; }
+      }
+      @keyframes flareBreath {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1; }
+      }
+      @keyframes slowRotate {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes blinkStep {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .rec-dot, .flare-breath, .lens-spin-slow, .cursor-blink {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#outer-clip)">
+    <!-- Outer peat-obsidian shell -->
+    <rect width="1000" height="455" fill="#050604"/>
+
+    <!-- Active Widescreen Aperture (2.20:1 outer canvas 1000×455) -->
+    <g clip-path="url(#aperture-clip)">
+      <rect x="0" y="40" width="1000" height="375" fill="url(#bg-vignette)"/>
+
+      <!-- Whisper-subtle architectural grid -->
+      <g stroke="#2A3326" stroke-width="0.6" opacity="0.34">
+        <line x1="200" y1="40" x2="200" y2="415"/>
+        <line x1="400" y1="40" x2="400" y2="415"/>
+        <line x1="600" y1="40" x2="600" y2="415"/>
+        <line x1="800" y1="40" x2="800" y2="415"/>
+        <line x1="0" y1="165" x2="1000" y2="165"/>
+        <line x1="0" y1="290" x2="1000" y2="290"/>
+      </g>
+
+      <!-- Faint Anamorphic Optical Concentric Rings -->
+      <g class="lens-spin-slow" fill="none" stroke-linecap="round">
+        <circle cx="500" cy="227.5" r="196" stroke="#2F5E45" stroke-width="0.8" stroke-dasharray="10 18" opacity="0.48"/>
+        <circle cx="500" cy="227.5" r="154" stroke="#5C3B24" stroke-width="0.7" stroke-dasharray="2 10" opacity="0.44"/>
+      </g>
+      <circle cx="500" cy="227.5" r="245" fill="none" stroke="#2A3326" stroke-width="0.6" opacity="0.28"/>
+
+      <!-- Center ambient warm umber-brown glow -->
+      <ellipse cx="500" cy="223.5" rx="380" ry="138" fill="url(#title-glow)"/>
+
+      <!-- Anamorphic Horizontal Lens Flare -->
+      <g class="flare-breath">
+        <rect x="40" y="186" width="920" height="3" fill="url(#anamorphic-streak)"/>
+        <rect x="120" y="187" width="760" height="1" fill="url(#flare-core)"/>
+        <ellipse cx="500" cy="187.5" rx="220" ry="20" fill="url(#anamorphic-streak)" opacity="0.18"/>
+      </g>
+
+      <!-- Subtle traveling vertical aperture sweep -->
+      <rect x="0" y="10" width="1000" height="44" fill="url(#scan-sweep)">
+        <animate attributeName="y" values="-10;425" dur="9.5s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- Side Exposure / Focus Tick Rulers -->
+      <g stroke="#3E4738" stroke-width="1" opacity="0.68">
+        <!-- Left vertical ticks -->
+        <line x1="22" y1="168" x2="30" y2="168"/>
+        <line x1="22" y1="183" x2="27" y2="183"/>
+        <line x1="22" y1="198" x2="27" y2="198"/>
+        <line x1="22" y1="213" x2="27" y2="213"/>
+        <line x1="22" y1="228" x2="34" y2="228" stroke="#65AB82" stroke-opacity="0.90"/>
+        <line x1="22" y1="243" x2="27" y2="243"/>
+        <line x1="22" y1="258" x2="27" y2="258"/>
+        <line x1="22" y1="273" x2="27" y2="273"/>
+        <line x1="22" y1="288" x2="30" y2="288"/>
+        <!-- Right vertical ticks -->
+        <line x1="970" y1="168" x2="978" y2="168"/>
+        <line x1="973" y1="183" x2="978" y2="183"/>
+        <line x1="973" y1="198" x2="978" y2="198"/>
+        <line x1="973" y1="213" x2="978" y2="213"/>
+        <line x1="966" y1="228" x2="978" y2="228" stroke="#65AB82" stroke-opacity="0.90"/>
+        <line x1="973" y1="243" x2="978" y2="243"/>
+        <line x1="973" y1="258" x2="978" y2="258"/>
+        <line x1="973" y1="273" x2="978" y2="273"/>
+        <line x1="970" y1="288" x2="978" y2="288"/>
+      </g>
+
+      <!-- Rule-of-thirds Crosshair Markers -->
+      <g stroke="#5A6351" stroke-width="0.9" opacity="0.48">
+        <line x1="327" y1="165" x2="339" y2="165"/>
+        <line x1="333" y1="159" x2="333" y2="171"/>
+        <line x1="661" y1="165" x2="673" y2="165"/>
+        <line x1="667" y1="159" x2="667" y2="171"/>
+        <line x1="327" y1="290" x2="339" y2="290"/>
+        <line x1="333" y1="284" x2="333" y2="296"/>
+        <line x1="661" y1="290" x2="673" y2="290"/>
+        <line x1="667" y1="284" x2="667" y2="296"/>
+      </g>
+
+      <!-- Center Top/Bottom Framing Ticks -->
+      <g stroke="#7C7F6D" stroke-width="1" opacity="0.58">
+        <line x1="500" y1="58" x2="500" y2="67"/>
+        <line x1="500" y1="388" x2="500" y2="397"/>
+      </g>
+
+      <!-- Camera Viewfinder L-Brackets (inner safe area) -->
+      <g fill="none" stroke-linecap="square">
+        <!-- Base Moss-Bark Brackets -->
+        <g stroke="#3E4738" stroke-width="1.5">
+          <path d="M 48 86 L 48 60 L 78 60"/>
+          <path d="M 922 60 L 952 60 L 952 86"/>
+          <path d="M 48 369 L 48 395 L 78 395"/>
+          <path d="M 922 395 L 952 395 L 952 369"/>
+        </g>
+        <!-- Crisp Dark-Emerald Corner Tips -->
+        <g stroke="#4F946C" stroke-width="2">
+          <path d="M 48 72 L 48 60 L 60 60"/>
+          <path d="M 940 60 L 952 60 L 952 72"/>
+          <path d="M 48 383 L 48 395 L 60 395"/>
+          <path d="M 940 395 L 952 395 L 952 383"/>
+        </g>
+      </g>
+
+      <!-- Aperture Inner Safe Micro-Labels -->
+      <text x="70" y="78" class="mono" font-size="9.5" fill="#5A6351" letter-spacing="1.8">AF-C  [WIDE]</text>
+      <text x="930" y="78" text-anchor="end" class="mono" font-size="9.5" fill="#5A6351" letter-spacing="1.8">LOG-C4  •  RAW</text>
+      <text x="70" y="385" class="mono" font-size="9.5" fill="#5A6351" letter-spacing="1.8">ITM UNIV  •  B.TECH AI &amp; ML</text>
+      <text x="930" y="385" text-anchor="end" class="mono" font-size="9.5" fill="#5A6351" letter-spacing="1.8">HYDERABAD, IN</text>
+
+      <!-- EDITORIAL CENTER TITLE CARD -->
+      <!-- Eyebrow Kicker -->
+      <g>
+        <line x1="364" y1="156" x2="392" y2="156" stroke="#8C5A3C" stroke-width="1" opacity="0.85"/>
+        <text x="500" y="160" text-anchor="middle" class="mono" font-size="11" fill="#B07D5B" letter-spacing="3.8">DIRECTOR&#8217;S CUT</text>
+        <line x1="608" y1="156" x2="636" y2="156" stroke="#8C5A3C" stroke-width="1" opacity="0.85"/>
+      </g>
+
+      <!-- Hero Display Name -->
+      <text x="500" y="224" text-anchor="middle" class="sans" font-size="52" font-weight="800" fill="url(#title-grad)" letter-spacing="6.5">ANUDEEP YELLUGANI</text>
+
+      <!-- Precision Brown-Umber Divider + Center Emerald/Brown Optical Diamond -->
+      <line x1="210" y1="249" x2="790" y2="249" stroke="url(#divider-grad)" stroke-width="1.2"/>
+      <polygon points="500,244.5 504.5,249 500,253.5 495.5,249" fill="#0C1812" stroke="#B07D5B" stroke-width="1.2"/>
+
+      <!-- Roles Line -->
+      <text x="500" y="277" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#CEC3B4" letter-spacing="3">
+        AI / ML ENGINEER<tspan fill="#65AB82" dx="12" dy="0">•</tspan><tspan dx="12" dy="0">GRAPHIC DESIGNER</tspan><tspan fill="#65AB82" dx="12" dy="0">•</tspan><tspan dx="12" dy="0">GAME ARTIST</tspan>
+      </text>
+
+      <!-- Minimal Tagline -->
+      <text x="500" y="307" text-anchor="middle" class="mono" font-size="11" fill="#7C7F6D" letter-spacing="1.2">
+        building intelligent systems, patented games &amp; cinematic worlds<tspan class="cursor-blink" fill="#65AB82">_</tspan>
+      </text>
+
+      <!-- Scanlines + Film Grain + Subtle Edge Shadow -->
+      <rect x="0" y="40" width="1000" height="375" fill="url(#scanlines)"/>
+      <rect x="0" y="40" width="1000" height="375" filter="url(#film-grain)"/>
+      <rect x="0" y="40" width="1000" height="375" fill="url(#edge-shadow)"/>
+    </g>
+
+    <!-- Anamorphic Letterbox Seam Borders -->
+    <line x1="0" y1="40" x2="1000" y2="40" stroke="#2A3326" stroke-width="1"/>
+    <line x1="0" y1="415" x2="1000" y2="415" stroke="#2A3326" stroke-width="1"/>
+
+    <!-- Traveling warm brown glint on top seam -->
+    <rect x="0" y="39.5" width="140" height="1.5" fill="url(#glint-grad)">
+      <animate attributeName="x" values="-160;1020" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+    <!-- Traveling warm brown glint on bottom seam (opposite phase) -->
+    <rect x="860" y="414" width="140" height="1.5" fill="url(#glint-grad)">
+      <animate attributeName="x" values="1020;-160" dur="6.8s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- TOP LETTERBOX BAR TELEMETRY (Peat Obsidian #050604) -->
+    <g>
+      <!-- REC Indicator Dot (ONLY red element in the entire artwork) -->
+      <circle cx="34" cy="20" r="8" fill="url(#rec-halo)">
+        <animate attributeName="r" values="7.5;11.5;7.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.85;0.14;0.85" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="34" cy="20" r="4" fill="#EF4444" class="rec-dot"/>
+      <text x="48" y="23.5" class="mono" font-size="11" font-weight="700" fill="#F2ECE4" letter-spacing="2">REC</text>
+      <text x="92" y="23.5" class="mono" font-size="10.5" fill="#7C7F6D" letter-spacing="1.8">•  24.000 FPS  •  2.20:1 ANAMORPHIC</text>
+
+      <!-- Right Top Telemetry -->
+      <text x="974" y="23.5" text-anchor="end" class="mono" font-size="10.5" fill="#7C7F6D" letter-spacing="1.8">
+        REEL 01<tspan fill="#3E4738" dx="10">|</tspan><tspan dx="10" fill="#A9A292">GITHUB.COM/AYELLUGANI-BLIP</tspan>
+      </text>
+    </g>
+
+    <!-- BOTTOM LETTERBOX BAR TELEMETRY (Peat Obsidian #050604) -->
+    <g>
+      <text x="26" y="438.5" class="mono" font-size="10" fill="#7C7F6D" letter-spacing="1.8">
+        SCOPE  <tspan fill="#B07D5B">2.20:1</tspan><tspan fill="#3E4738" dx="10">•</tspan><tspan dx="10">CYBER AVENGERS</tspan><tspan fill="#3E4738" dx="10">•</tspan><tspan dx="10">FARM2AYUR</tspan><tspan fill="#3E4738" dx="10">•</tspan><tspan dx="10">CYBERFORGE AI</tspan>
+      </text>
+
+      <!-- Center subtle camera exposure ticks -->
+      <g stroke="#3E4738" stroke-width="1" opacity="0.62">
+        <line x1="654" y1="433.5" x2="654" y2="439.5"/>
+        <line x1="666" y1="434.5" x2="666" y2="439.5"/>
+        <line x1="678" y1="434.5" x2="678" y2="439.5"/>
+        <line x1="690" y1="432.5" x2="690" y2="440.5" stroke="#65AB82"/>
+        <line x1="702" y1="434.5" x2="702" y2="439.5"/>
+        <line x1="714" y1="434.5" x2="714" y2="439.5"/>
+        <line x1="726" y1="433.5" x2="726" y2="439.5"/>
+      </g>
+
+      <text x="974" y="438.5" text-anchor="end" class="mono" font-size="10" fill="#7C7F6D" letter-spacing="1.8">
+        ISO 800  •  T1.4  •  180°
+      </text>
+    </g>
+
+    <!-- Crisp Outer Frame Border -->
+    <rect x="0.5" y="0.5" width="999" height="454" rx="10" ry="10" fill="none" stroke="#2A3326" stroke-width="1"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="32" viewBox="0 0 176 32" role="img" aria-label="Cyber Avengers">
+  <rect x="0.5" y="0.5" width="175" height="31" rx="6" fill="#0C1812" stroke="#2F4030" stroke-width="1"/>
+  <!-- Clean non-shield quantum / node orbit icon -->
+  <circle cx="19" cy="16" r="2" fill="#B07D5B"/>
+  <ellipse cx="19" cy="16" rx="6.5" ry="2.6" transform="rotate(-35 19 16)" fill="none" stroke="#65AB82" stroke-width="1.1"/>
+  <ellipse cx="19" cy="16" rx="6.5" ry="2.6" transform="rotate(35 19 16)" fill="none" stroke="#4F946C" stroke-width="1.1"/>
+  <text x="34" y="20" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#F2ECE4" letter-spacing="1.05">CYBER AVENGERS</text>
+  <path d="M157 18.5 L161.5 14 M158 14 L161.5 14 L161.5 17.5" fill="none" stroke="#7C7F6D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
